@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quote History</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Quote History</h1>
+
+    {% for quote, author in quotes %}
+    <div class="history-card">
+        <p>"{{ quote }}"</p>
+        <strong>- {{ author }}</strong>
+    </div>
+    {% endfor %}
+
+    <a href="/">
+        <button>Back</button>
+    </a>
+</div>
+
+</body>
+</html>
